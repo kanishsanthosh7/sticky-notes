@@ -1,0 +1,97 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.container {
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.add-note-btn {
+    background-color: #ff7f50;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.add-note-btn:hover {
+    background-color: #ff6347;
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.note {
+    width: 220px;
+    height: 220px;
+    background: linear-gradient(135deg, #ff1493, #ff6347);
+    border-radius: 12px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 14px;
+    color: white;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.note:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.note .content {
+    flex-grow: 1;
+    resize: none;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: white;
+    padding: 5px;
+    overflow-y: auto;
+}
+
+.note button {
+    background-color: #ff4757;
+    color: white;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.note button:hover {
+    background-color: #d63031;
+    transform: scale(1.1);
+}
+
+.note button:active {
+    transform: scale(0.95);
+}
